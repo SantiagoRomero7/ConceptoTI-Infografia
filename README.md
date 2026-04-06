@@ -41,7 +41,7 @@ Infografía interactiva en HTML/CSS que presenta un recorrido visual sobre las T
 
 ## Autor
 
-- Santiago Romero Saavedra
+- Santiago Romero Saavedra 
 
 ## Notas
 
